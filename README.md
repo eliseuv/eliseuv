@@ -1,6 +1,6 @@
 # Hi there, I'm Eliseu
 
-### Software Engineer & Computational Scientist
+### Computational Scientist & Software Engineer
 
 #### [Personal Website](https://eliseuv.dev)
 
